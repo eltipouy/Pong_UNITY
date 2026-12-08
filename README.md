@@ -41,4 +41,6 @@ Puedes utilizarlo como referencia para explorar sus recursos, estudiar su organi
 
 ## 👨‍🏫 Autor
 
+**[Sebastian Ferreira Martinez](https://linktr.ee/SEBASFERREIRA)**
+
 Proyecto desarrollado como material de apoyo para la materia **Unity Aplicada en Videojuegos**, de la carrera de **Ingeniería en Videojuegos**.
